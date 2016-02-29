@@ -10,4 +10,4 @@ For devices which implement the optional cryptography extensions to the the ARMv
 
 ![](https://www.criticalblue.com/github/aes-sha.png)
 
-
+Crypto extension support is configurable and is enabled by defining MBEDTLS_ARM_CRYTO_C in include/mbedtls/config.h
